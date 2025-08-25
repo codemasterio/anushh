@@ -11,11 +11,11 @@ const LoadingScreen = ({ onComplete }: LoadingScreenProps) => {
   const [showCursor, setShowCursor] = useState(true);
 
   const loadingSteps = [
-    { text: 'Initializing portfolio...', delay: 0 },
-    { text: 'Loading components...', delay: 800 },
-    { text: 'Compiling experiences...', delay: 1600 },
-    { text: 'Optimizing performance...', delay: 2200 },
-    { text: 'Ready to showcase!', delay: 2800 }
+    { text: ' Initializing portfolio...', delay: 0 },
+    { text: ' Loading components...', delay: 50 },
+    { text: ' Compiling experiences...', delay: 30 },
+    { text: ' Optimizing performance...', delay: 30 },
+    { text: ' Ready to Showcase!', delay: 70 }
   ];
 
   const typewriterEffect = (text: string, callback?: () => void) => {

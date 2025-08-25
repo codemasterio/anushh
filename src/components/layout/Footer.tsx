@@ -11,7 +11,7 @@ const Footer = () => {
             {/* Brand */}
             <div className="space-y-4">
               <h3 className="text-2xl font-bold gradient-text">
-                Portfolio
+                Anush Naik
               </h3>
               <p className="text-muted-foreground leading-relaxed">
                 Passionate software developer crafting digital experiences 
@@ -54,7 +54,7 @@ const Footer = () => {
                   href="mailto:hello@developer.com"
                   className="text-primary hover:text-primary-glow transition-colors duration-300 underline-animation"
                 >
-                  hello@developer.com
+                  anushnaik951@gmail.com
                 </a>
               </div>
             </div>
@@ -72,7 +72,7 @@ const Footer = () => {
               </div>
               
               <div className="text-xs text-muted-foreground font-mono">
-                Built with React + TypeScript + Tailwind CSS
+                Built with Love and Effort.:)
               </div>
             </div>
           </div>

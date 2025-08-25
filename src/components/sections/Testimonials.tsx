@@ -4,58 +4,49 @@ import { Card, CardContent } from '@/components/ui/card';
 const Testimonials = () => {
   const testimonials = [
     {
-      name: 'Sarah Johnson',
-      role: 'Product Manager',
-      company: 'TechCorp Solutions',
+      name: 'Hackathon Judge',
+      role: 'Technical Evaluator',
+      company: 'HackToFuture 2024',
       avatar: '/api/placeholder/80/80',
       rating: 5,
-      text: 'Working with this developer was an absolute pleasure. The attention to detail and technical expertise exceeded our expectations. The project was delivered on time and the code quality was exceptional.',
-      linkedin: 'https://linkedin.com'
+      text: 'Anush demonstrated exceptional problem-solving skills during Hack2Hire. His Agri Product Transportation solution addressed real-world challenges with innovative technical implementation. His ability to work under pressure and deliver a functional prototype was impressive.',
+      linkedin: '#'
     },
     {
-      name: 'Michael Chen',
-      role: 'CTO',
-      company: 'StartupXYZ',
+      name: 'Mr.Teerthraj',
+      role: 'Photographer',
+      company: 'Teerthraj Photography',
       avatar: '/api/placeholder/80/80',
       rating: 5,
-      text: 'Fantastic developer with deep understanding of modern web technologies. The solution provided was scalable, efficient, and perfectly aligned with our business needs. Highly recommended!',
-      linkedin: 'https://linkedin.com'
+      text: '.Anush is a talented Designer and Developer, He really made my website look Wowww and literally boosted my website traffic.',
+      linkedin: '#'
     },
     {
-      name: 'Emily Rodriguez',
-      role: 'UI/UX Designer',
-      company: 'Creative Agency',
-      avatar: '/api/placeholder/80/80',
-      rating: 5,
-      text: 'The collaboration was seamless from design to implementation. Every pixel-perfect detail was translated beautifully into code, and the performance optimizations were impressive.',
-      linkedin: 'https://linkedin.com'
-    },
-    {
-      name: 'David Wilson',
-      role: 'Lead Developer',
-      company: 'Enterprise Inc',
-      avatar: '/api/placeholder/80/80',
-      rating: 5,
-      text: 'Outstanding problem-solving skills and clean coding practices. The developer brought innovative solutions to complex challenges and maintained excellent communication throughout the project.',
-      linkedin: 'https://linkedin.com'
-    },
-    {
-      name: 'Lisa Parker',
-      role: 'Founder',
-      company: 'Digital Innovations',
-      avatar: '/api/placeholder/80/80',
-      rating: 5,
-      text: 'Professional, reliable, and technically brilliant. The MVP was delivered ahead of schedule with features we didn\'t even know we needed. This partnership was instrumental to our success.',
-      linkedin: 'https://linkedin.com'
-    },
-    {
-      name: 'James Thompson',
+      name: 'Dr. surendra',
       role: 'Senior Developer',
-      company: 'Global Tech',
+      company: 'HackAzure',
       avatar: '/api/placeholder/80/80',
       rating: 5,
-      text: 'Excellent mentor and collaborator. The code reviews were insightful, and the knowledge sharing helped our entire team level up. A true asset to any development project.',
-      linkedin: 'https://linkedin.com'
+      text: 'Anush was a standout participant in our hackathon. His Lost and Found Website solution combined technical excellence with practical utility. His understanding of full-stack development and ability to quickly learn and implement new technologies was remarkable.',
+      linkedin: '#'
+    },
+    {
+      name: 'Abul khasim',
+      role: 'Fellow Student',
+      company: 'GMIT',
+      avatar: '/api/placeholder/80/80',
+      rating: 5,
+      text: 'Working with Anush on the Blood Web Audit Tool System was a great experience. His technical skills were instrumental in delivering a robust solution. He consistently went above and beyond to ensure the project\'s success.',
+      linkedin: '#'
+    },
+    {
+      name: 'Ramya',
+      role: 'Event Coordinator',
+      company: 'Utkarsha',
+      avatar: '/api/placeholder/80/80',
+      rating: 5,
+      text: 'Anush\'s performance in our hackathon was outstanding. His ability to develop a Human Disease Prediction model in just 2 hours demonstrated not only his technical skills but also his ability to work efficiently under tight deadlines.',
+      linkedin: '#'
     }
   ];
 
@@ -144,26 +135,26 @@ const Testimonials = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
               <div>
                 <div className="text-3xl lg:text-4xl font-bold gradient-text mb-2">
-                  25+
+                  5+
                 </div>
                 <div className="text-muted-foreground font-mono text-sm tracking-wider uppercase">
-                  Happy Clients
+                  Hackathons Won
                 </div>
               </div>
               <div>
                 <div className="text-3xl lg:text-4xl font-bold gradient-text mb-2">
-                  98%
+                  10+
                 </div>
                 <div className="text-muted-foreground font-mono text-sm tracking-wider uppercase">
-                  Project Success Rate
+                  Projects Built
                 </div>
               </div>
               <div>
                 <div className="text-3xl lg:text-4xl font-bold gradient-text mb-2">
-                  5.0★
+                  15+
                 </div>
                 <div className="text-muted-foreground font-mono text-sm tracking-wider uppercase">
-                  Average Rating
+                  Technologies Used
                 </div>
               </div>
             </div>
@@ -172,11 +163,11 @@ const Testimonials = () => {
           {/* Call to Action */}
           <div className="text-center mt-12">
             <h3 className="text-2xl font-bold text-foreground mb-4">
-              Ready to Start Your Project?
+              Let's Build Something Amazing Together
             </h3>
             <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-              Join the growing list of satisfied clients who have transformed 
-              their ideas into successful digital solutions.
+              Whether it's a full-stack application, AI/ML solution, or a hackathon project,
+              I'm excited to collaborate and bring innovative ideas to life.
             </p>
             <button
               onClick={() => {
@@ -185,7 +176,7 @@ const Testimonials = () => {
               }}
               className="inline-flex items-center px-6 py-3 bg-gradient-primary text-primary-foreground font-mono rounded-lg hover:scale-105 transition-all duration-300 glow-effect"
             >
-              Let's Work Together
+              Get In Touch
             </button>
           </div>
         </div>

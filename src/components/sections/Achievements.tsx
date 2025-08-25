@@ -5,53 +5,53 @@ const Achievements = () => {
   const achievements = [
     {
       icon: Trophy,
-      title: 'Hackathon Winner',
-      description: 'First place in Regional Web Development Competition 2024',
+      title: '1st Place - Hack2Hire',
+      description: 'Won 1st place at PESIT, Shivamogga for developing an innovative Agri Product Transportation solution',
+      date: '2024',
+      highlight: true
+    },
+    {
+      icon: Trophy,
+      title: '2nd Place - GDSC',
+      description: 'Secured 2nd place at GMIT, Davangere for building and proposing the idea on Sustainable Development',
       date: '2024',
       highlight: true
     },
     {
       icon: Award,
-      title: 'Certified Developer',
-      description: 'AWS Certified Solutions Architect - Associate',
-      date: '2023',
-      highlight: false
-    },
-    {
-      icon: Star,
-      title: 'Open Source Contributor',
-      description: 'Active contributor to React ecosystem with 500+ GitHub stars',
-      date: 'Ongoing',
-      highlight: false
-    },
-    {
-      icon: Users,
-      title: 'Team Leadership',
-      description: 'Led a team of 5 developers in delivering enterprise solution',
+      title: 'Best Innovation Award',
+      description: 'Awarded at JIT, Bangalore for creating an AI-powered Stock Analysis tool',
       date: '2023',
       highlight: true
     },
     {
-      icon: Code,
-      title: 'Full Stack Mastery',
-      description: 'Completed comprehensive full-stack development certification',
-      date: '2022',
+      icon: Trophy,
+      title: '3rd Place - HackAzure',
+      description: 'Secured 3rd place at BIET, Davangere in another hackathon',
+      date: '2023',
       highlight: false
     },
     {
-      icon: Calendar,
-      title: 'Conference Speaker',
-      description: 'Spoke at DevCon 2023 about Modern React Patterns',
+      icon: Code,
+      title: 'Hackathon Winner - Utkarsha',
+      description: 'Won the hackathon at UBDT College by developing a Human Disease Prediction model in just 2 hours',
+      date: '2023',
+      highlight: true
+    },
+    {
+      icon: Users,
+      title: 'National Level Hackathon',
+      description: 'Secured 6th Position among 102 Teams at JNNCE, Shivamogga',
       date: '2023',
       highlight: false
     }
   ];
 
   const stats = [
-    { number: '50+', label: 'Projects Completed' },
-    { number: '3+', label: 'Years Experience' },
-    { number: '15+', label: 'Technologies Mastered' },
-    { number: '100%', label: 'Client Satisfaction' }
+    { value: '5+', label: 'Hackathons Won' },
+    { value: '10+', label: 'Projects Built' },
+    { value: '2', label: 'Internships' },
+    { value: '15+', label: 'Technologies Used' }
   ];
 
   return (
@@ -67,8 +67,7 @@ const Achievements = () => {
               Milestones & <span className="gradient-text">Recognition</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              A journey of continuous learning, growth, and achievement in the world 
-              of software development and technology innovation.
+              Beyond academics and work, I'm an active participant in hackathons, <span className="text-green-500 font-medium">Winner of 5+ national-level hackathons</span>, with hands-on experience in teamwork, innovation, and problem-solving under pressure.
             </p>
           </div>
 
@@ -81,7 +80,7 @@ const Achievements = () => {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <div className="text-4xl lg:text-5xl font-bold gradient-text mb-2">
-                  {stat.number}
+                  {stat.value}
                 </div>
                 <div className="text-muted-foreground font-mono text-sm tracking-wider uppercase">
                   {stat.label}
@@ -97,20 +96,12 @@ const Achievements = () => {
               return (
                 <Card 
                   key={achievement.title}
-                  className={`bg-card/50 border-border transition-all duration-500 card-hover animate-fade-in group ${
-                    achievement.highlight 
-                      ? 'border-primary/50 bg-primary/5' 
-                      : 'hover:border-primary/30'
-                  }`}
+                  className={`p-6 rounded-xl transition-all duration-300 hover:shadow-lg bg-card/50 hover:bg-gradient-to-br hover:from-primary/10 hover:to-primary/5 hover:border-l-4 hover:border-primary`}
                   style={{ animationDelay: `${index * 0.15}s` }}
                 >
-                  <CardContent className="p-6">
+                  <CardContent className="p-0">
                     <div className="flex items-start justify-between mb-4">
-                      <div className={`w-12 h-12 rounded-lg flex items-center justify-center transition-colors duration-300 ${
-                        achievement.highlight 
-                          ? 'bg-primary/20 text-primary' 
-                          : 'bg-secondary/50 text-primary group-hover:bg-primary/10'
-                      }`}>
+                      <div className="w-12 h-12 rounded-lg flex items-center justify-center transition-colors duration-300 bg-secondary/50 text-primary group-hover:bg-primary/20 group-hover:text-primary">
                         <Icon className="w-6 h-6" />
                       </div>
                       <span className="text-xs font-mono text-muted-foreground bg-secondary/30 px-2 py-1 rounded">
@@ -118,7 +109,7 @@ const Achievements = () => {
                       </span>
                     </div>
                     
-                    <h3 className="text-lg font-semibold text-foreground mb-2">
+                    <h3 className="text-lg font-semibold text-foreground mb-1">
                       {achievement.title}
                     </h3>
                     

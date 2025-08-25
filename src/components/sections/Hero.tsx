@@ -1,4 +1,4 @@
-import { ArrowDown, Github, Linkedin, Mail, Download, Sparkles } from 'lucide-react';
+import { ArrowDown, Github, Linkedin, Mail, Download, Sparkles, Phone, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useEffect, useState } from 'react';
 import ScrollReveal from '@/components/ui/ScrollReveal';
@@ -46,15 +46,15 @@ const Hero = () => {
             <div className="space-y-8">
               <div className="space-y-4">
                 <AnimatedText delay={400} className="text-primary font-mono text-sm tracking-wider uppercase">
-                  /01 — Introduction
+                  Full Stack Developer & AI/ML Enthusiast
                 </AnimatedText>
                 
                 <div className="relative">
                   <AnimatedText delay={600}>
                     <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight">
-                      <span className="block text-foreground hover:text-shimmer transition-all duration-300">Crafting</span>
-                      <span className="block gradient-text hover:scale-105 transition-transform duration-300 cursor-default">Digital</span>
-                      <span className="block text-foreground hover:text-shimmer transition-all duration-300">Experiences</span>
+                      <span className="block text-foreground hover:text-shimmer transition-all duration-300">Anush Naik</span>
+                      <span className="block gradient-text hover:scale-105 transition-transform duration-300 cursor-default">Full Stack Developer</span>
+                      <span className="block text-foreground hover:text-shimmer transition-all duration-300">AI/ML Enthusiast</span>
                     </h1>
                   </AnimatedText>
                   
@@ -65,11 +65,23 @@ const Hero = () => {
                 </div>
                 
                 <AnimatedText delay={800}>
-                  <p className="text-xl text-muted-foreground max-w-2xl leading-relaxed">
-                    Software Developer specializing in creating innovative web solutions 
-                    that transform ideas into reality. Passionate about clean code, 
-                    modern technologies, and exceptional user experiences.
+                  <p className="text-lg md:text-xl text-muted-foreground max-w-lg">
+                    Full-stack developer with expertise in React.js, Node.js, and AI/ML. Building efficient web applications and AI solutions.
                   </p>
+                  <div className="mt-4 space-y-2">
+                    <div className="flex items-center gap-2">
+                      <Mail className="w-4 h-4 text-primary" />
+                      <a href="mailto:anushnaik951@gmail.com" className="hover:text-primary transition-colors">anushnaik951@gmail.com</a>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <Phone className="w-4 h-4 text-primary" />
+                      <a href="tel:+917483418371" className="hover:text-primary transition-colors">+91 7483418371</a>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <MapPin className="w-4 h-4 text-primary" />
+                      <span>Karnataka, India</span>
+                    </div>
+                  </div>
                 </AnimatedText>
               </div>
 
@@ -88,9 +100,12 @@ const Hero = () => {
                     variant="outline" 
                     size="lg" 
                     className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 font-mono magnetic-hover pulse-border"
+                    asChild
                   >
-                    Download CV
-                    <Download className="ml-2 h-4 w-4" />
+                    <a href="#contact">
+                      Contact Me
+                      <Mail className="ml-2 h-4 w-4" />
+                    </a>
                   </Button>
                 </div>
               </AnimatedText>

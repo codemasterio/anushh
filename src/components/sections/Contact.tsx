@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Github, Linkedin, Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -18,17 +18,51 @@ const Contact = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Basic validation
+    if (!formData.name || !formData.email || !formData.message) {
+      toast({
+        title: 'Error',
+        description: 'Please fill in all required fields',
+        variant: 'destructive',
+      });
+      return;
+    }
+
+    // Email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(formData.email)) {
+      toast({
+        title: 'Error',
+        description: 'Please enter a valid email address',
+        variant: 'destructive',
+      });
+      return;
+    }
+
     setIsSubmitting(true);
 
-    // Simulate form submission
-    setTimeout(() => {
+    try {
+      // Here you would typically make an API call to your backend
+      // For now, we'll simulate a successful submission
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
       toast({
         title: 'Message Sent!',
         description: 'Thank you for reaching out. I\'ll get back to you soon.',
       });
+      
+      // Reset form
       setFormData({ name: '', email: '', subject: '', message: '' });
+    } catch (error) {
+      toast({
+        title: 'Error',
+        description: 'Failed to send message. Please try again later.',
+        variant: 'destructive',
+      });
+    } finally {
       setIsSubmitting(false);
-    }, 1000);
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -42,27 +76,27 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      details: 'hello@developer.com',
-      link: 'mailto:hello@developer.com'
+      details: 'anushnaik951@gmail.com',
+      link: 'mailto:anushnaik951@gmail.com'
     },
     {
       icon: Phone,
       title: 'Phone',
-      details: '+1 (555) 123-4567',
-      link: 'tel:+15551234567'
+      details: '+91 7483418371',
+      link: 'tel:+917483418371'
     },
     {
       icon: MapPin,
       title: 'Location',
-      details: 'San Francisco, CA',
-      link: null
+      details: 'Karnataka, India',
+      link: 'https://www.google.com/maps/place/Karnataka/'
     }
   ];
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-    { icon: Twitter, href: 'https://twitter.com', label: 'Twitter' }
+    { icon: Github, url: 'https://github.com/yourusername', label: 'GitHub' },
+    { icon: Linkedin, url: 'https://linkedin.com/in/yourusername', label: 'LinkedIn' },
+    { icon: Instagram, url: 'https://www.instagram.com/_anush_s_n_35/', label: 'Instagram' }
   ];
 
   return (
@@ -135,7 +169,7 @@ const Contact = () => {
                     return (
                       <a
                         key={social.label}
-                        href={social.href}
+                        href={social.url}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-10 h-10 bg-secondary/50 rounded-lg flex items-center justify-center text-muted-foreground hover:text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-110"

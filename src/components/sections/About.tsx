@@ -7,29 +7,30 @@ const About = () => {
   const values = [
     {
       icon: Code2,
-      title: 'Clean Code',
-      description: 'Writing maintainable, scalable, and efficient code that stands the test of time.'
+      title: 'Full Stack Development',
+      description: 'Expertise in building end-to-end web applications using modern technologies.'
     },
     {
       icon: Zap,
-      title: 'Performance',
-      description: 'Optimizing every detail to deliver lightning-fast user experiences.'
+      title: 'AI/ML Solutions',
+      description: 'Passionate about developing intelligent systems and machine learning models.'
     },
     {
       icon: Heart,
-      title: 'Passion',
-      description: 'Genuine love for technology and creating solutions that make a difference.'
+      title: 'Problem Solving',
+      description: 'Strong analytical skills with a track record of winning multiple hackathons.'
     },
     {
       icon: Target,
-      title: 'Focus',
-      description: 'Dedicated attention to detail and commitment to exceeding expectations.'
+      title: 'Clean Code',
+      description: 'Writing maintainable, scalable, and efficient code that stands the test of time.'
     }
   ];
 
   const skills = [
-    'React', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB',
-    'AWS', 'Docker', 'Git', 'Tailwind CSS', 'Next.js', 'Express.js'
+    'React.js', 'Node.js', 'Express.js', 'MongoDB', 'Python', 'Java',
+    'JavaScript', 'TypeScript', 'TensorFlow', 'OpenCV', 'NLP', 'AI/ML',
+    'Tailwind CSS', 'Shadcn', 'N8N', 'LLMs', 'Prompt Engineering', 'Data Science'
   ];
 
   return (
@@ -44,14 +45,12 @@ const About = () => {
               </AnimatedText>
               <AnimatedText delay={400}>
                 <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-                  Building <span className="gradient-text hover:scale-105 transition-transform duration-300 cursor-default">Tomorrow's</span> Solutions
+                  Full-Stack Developer & <span className="gradient-text hover:scale-105 transition-transform duration-300 cursor-default">AI/ML</span> Enthusiast
                 </h2>
               </AnimatedText>
               <AnimatedText delay={600}>
-                <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                  I'm a passionate software developer with a keen eye for detail and a drive 
-                  to create exceptional digital experiences. My journey in technology is fueled 
-                  by curiosity and the desire to solve complex problems through elegant code.
+                <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+                  Full-stack developer with strong proficiency in React.js, Node.js, and Express.js, building efficient and scalable web applications. Experienced in both front-end and back-end development with additional expertise in Python, Java, JavaScript, and MongoDB. Proven track record of delivering scalable applications, building AI/ML solutions, and winning 5+ hackathons. Strong problem-solving, teamwork, and adaptability with a passion for modern technologies like LLMs and AI Agents.
                 </p>
               </AnimatedText>
             </div>
@@ -64,21 +63,13 @@ const About = () => {
                 <h3 className="text-2xl font-bold text-foreground">My Journey</h3>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p className="hover:text-foreground transition-colors duration-300">
-                    My passion for technology began early, driven by curiosity about how 
-                    digital systems work. This led me to pursue software development, where 
-                    I discovered the perfect blend of logic, creativity, and problem-solving.
+                    Currently pursuing my B.E in Computer Science at G M Institute of Technology, I've developed a strong foundation in both theoretical concepts and practical applications of computer science. My journey in technology has been marked by a deep curiosity and passion for problem-solving.
                   </p>
                   <p className="hover:text-foreground transition-colors duration-300">
-                    Over the years, I've honed my skills across various technologies and 
-                    frameworks, always staying current with industry trends. I believe in 
-                    writing code that not only works but is also maintainable, scalable, 
-                    and efficient.
+                    My professional journey includes impactful roles at Vidal Health as a Junior Web Developer and at SPARK as an AI/ML Developer, where I developed an Oral Cancer Detection model in collaboration with Subbaiah Medical College. These experiences have honed my skills in both web development and AI/ML.
                   </p>
                   <p className="hover:text-foreground transition-colors duration-300">
-                    When I'm not coding, you'll find me exploring new technologies, 
-                    contributing to open-source projects, or mentoring fellow developers. 
-                    I'm always eager to take on new challenges and push the boundaries 
-                    of what's possible.
+                    Beyond academics and work, I'm an active participant in hackathons, <span className="text-green-500 font-medium">Winner of 5+ national-level hackathons</span>, with hands-on experience in teamwork, innovation, and problem-solving under pressure. These experiences have not only sharpened my technical skills but also taught me the value of teamwork, innovation, and thinking outside the box.
                   </p>
                 </div>
               </div>

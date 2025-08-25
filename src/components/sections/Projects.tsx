@@ -1,52 +1,63 @@
-import { ExternalLink, Github, Zap, Smartphone, Globe, Database } from 'lucide-react';
+import { ExternalLink, Github, Zap, Smartphone, Globe, Database, Camera } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
 const Projects = () => {
   const projects = [
     {
-      title: 'E-Commerce Platform',
-      description: 'Full-stack e-commerce solution with modern payment integration, inventory management, and admin dashboard.',
-      technologies: ['React', 'Node.js', 'PostgreSQL', 'Stripe', 'AWS'],
+      title: 'Blood Bank Management System',
+      description: 'A comprehensive blood bank management system that connects donors with recipients, tracks blood inventory, and manages donor records.',
+      technologies: ['ReactJS', 'NodeJS', 'MongoDB', 'ExpressJS', 'JWT Authentication'],
       category: 'Web Application',
       icon: Globe,
       featured: true,
-      image: '/api/placeholder/600/400',
-      github: 'https://github.com',
-      live: 'https://demo.example.com'
+      image: '/images/projects/BloodBank.png',
+      github: 'https://github.com/codemasterio',
+      live: 'https://astonishing-dragon-85d6b7.netlify.app/'
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative project management tool with real-time updates, team collaboration, and advanced analytics.',
-      technologies: ['React Native', 'Firebase', 'TypeScript', 'Redux'],
-      category: 'Mobile App',
-      icon: Smartphone,
-      featured: false,
-      image: '/api/placeholder/600/400',
-      github: 'https://github.com',
-      live: 'https://app.example.com'
-    },
-    {
-      title: 'Analytics Dashboard',
-      description: 'Real-time data visualization dashboard with custom charts, filters, and export functionality.',
-      technologies: ['Vue.js', 'D3.js', 'Python', 'FastAPI', 'MongoDB'],
-      category: 'Data Visualization',
-      icon: Database,
-      featured: true,
-      image: '/api/placeholder/600/400',
-      github: 'https://github.com',
-      live: 'https://analytics.example.com'
-    },
-    {
-      title: 'AI Chat Assistant',
-      description: 'Intelligent chatbot with natural language processing, context awareness, and multi-language support.',
-      technologies: ['Python', 'TensorFlow', 'FastAPI', 'React', 'OpenAI'],
+      title: 'Oral Cancer Detection Model',
+      description: 'AI/ML model developed in collaboration with Subbaiah Medical College for early detection of oral cancer using medical imaging.',
+      technologies: ['TensorFlow', 'OpenCV', 'Python', 'Deep Learning', 'Computer Vision'],
       category: 'AI/ML',
       icon: Zap,
-      featured: false,
-      image: '/api/placeholder/600/400',
-      github: 'https://github.com',
-      live: 'https://chat.example.com'
+      featured: true,
+      image: '/images/projects/OralcancerPrediction.png',
+      github: 'https://github.com/codemasterio',
+      live: 'https://oralcancerpredfin.onrender.com/'
+    },
+    {
+      title: 'Web Audit Tool',
+      description: 'Comprehensive web application security and performance auditing tool with detailed reports and recommendations.',
+      technologies: ['ReactJS', 'NodeJS', 'ExpressJS', 'Shadcn', 'OWASP', 'Lighthouse'],
+      category: 'Web Development',
+      icon: Database,
+      featured: true,
+      image: '/images/projects/Webaudit tool.png',
+      github: 'https://github.com/codemasteriol',
+      live: '#'
+    },
+    {
+      title: 'Stock Prediction Website',
+      description: 'Platform for stock market analysis and prediction using machine learning algorithms and data visualization.',
+      technologies: ['Python', 'Flask', 'ReactJS', 'Matplotlib', 'Plotly', 'Machine Learning'],
+      category: 'Data Science',
+      icon: Zap,
+      featured: true,
+      image: '/images/projects/Stockmarket.png',
+      github: 'https://github.com/codemasterio',
+      live: 'https://scintillating-khapse-f612dd.netlify.app/'
+    },
+    {
+      title: 'Teertha Photography',
+      description: 'A professional photography portfolio website showcasing stunning visual content with a clean, responsive design.',
+      technologies: ['ReactJS', 'Tailwind CSS', 'Framer Motion', 'Responsive Design'],
+      category: 'Web Development',
+      icon: Camera,
+      featured: true,
+      image: '/images/projects/Teerthaphotography.png',
+      github: 'https://github.com/codemasterio',
+      live: 'https://teerthapphotography.netlify.app/'
     }
   ];
 
@@ -86,8 +97,24 @@ const Projects = () => {
                   <div className={`${!isEven ? 'lg:col-start-2' : ''}`}>
                     <Card className="bg-card/50 border-border hover:border-primary/50 transition-all duration-500 card-hover overflow-hidden">
                       <div className="relative group">
-                        <div className="aspect-video bg-gradient-dark flex items-center justify-center">
-                          <Icon className="w-16 h-16 text-primary/50" />
+                        <div className="aspect-video bg-gradient-dark overflow-hidden">
+                          <img 
+                            src={project.image} 
+                            alt={project.title}
+                            className="w-full h-full object-cover"
+                            onError={(e) => {
+                              // Fallback to icon if image fails to load
+                              const target = e.target as HTMLImageElement;
+                              target.style.display = 'none';
+                              const icon = document.createElement('div');
+                              icon.className = 'w-full h-full flex items-center justify-center';
+                              const iconElement = document.createElement('div');
+                              iconElement.className = 'w-16 h-16 text-primary/50';
+                              iconElement.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-image"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>`;
+                              icon.appendChild(iconElement);
+                              target.parentNode?.insertBefore(icon, target.nextSibling);
+                            }}
+                          />
                         </div>
                         <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                         <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -191,7 +218,7 @@ const Projects = () => {
                 className="border-primary text-primary hover:bg-primary hover:text-primary-foreground font-mono"
                 asChild
               >
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
                   <Github className="w-4 h-4 mr-2" />
                   View All Projects on GitHub
                 </a>
